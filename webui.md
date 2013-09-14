@@ -33,3 +33,15 @@ In this section we can start and stop (see [Main Vs Runnable](https://github.com
 
 #### Manage main application
 ![manage-main](https://github.com/cloudius-systems/mgmt/wiki/pics/osv-manage-main.png)
+
+Notice that when we run a main based application once we start it no further action could change its state:
+
+#### Manage main running
+![manage-main](https://github.com/cloudius-systems/mgmt/wiki/pics/osv-manage-main-running.png)
+
+
+## Monitor 
+In this section we can view (right now only permgen) different metrics of OSv
+
+#### OSv monitor
+![manage-main](https://github.com/cloudius-systems/mgmt/wiki/pics/osv-monitor.png)
