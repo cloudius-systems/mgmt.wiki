@@ -32,4 +32,4 @@ In this section we can start and stop (see [Main Vs Runnable](https://github.com
 ![manage](https://github.com/cloudius-systems/mgmt/wiki/pics/osv-manage-empty.png)
 
 #### Manage main application
-![manage-main](https://github.com/cloudius-systems/mgmt/wiki/pics/osv-upload-main.png)
+![manage-main](https://github.com/cloudius-systems/mgmt/wiki/pics/osv-manage-main.png)
