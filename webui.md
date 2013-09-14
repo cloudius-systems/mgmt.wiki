@@ -14,9 +14,11 @@ Build from the ground up to support easy deployment and management the OSv web i
 
 In this page we can select and upload zip files, each zip file should contain a json and the jar files of the application (see for full example), once a file has been uploaded it will turn up on the manage page.
 
-Deploy page
+### Deploy page
+
 ![deploy page](https://github.com/cloudius-systems/mgmt/wiki/pics/osv-deploy.png)
 
 
-Uploading main [example application](https://github.com/cloudius-systems/mgmt/tree/master/example)
+### Uploading main [example application](https://github.com/cloudius-systems/mgmt/tree/master/example)
+
 ![deployed](https://github.com/cloudius-systems/mgmt/wiki/pics/osv-deploy-uploaded.png)
