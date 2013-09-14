@@ -6,4 +6,4 @@ Build from the ground up to support easy deployment and management the OSv web i
 * manage, where we start (and optionally stop) our applications.
 * monitor, where we can view JVM and OS metrics.
 
-![home page](https://github.com/cloudius-systems/mgmt/wiki/webui))
+![home page](https://github.com/cloudius-systems/mgmt/wiki/pics/osv-home.png)
