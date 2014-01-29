@@ -31,5 +31,5 @@ It contains methods to help with argument completion, "daemonization" and simple
 
 CRaSH executes this script for each session. This is where the prompt is configured,
 where we simulate a "current working directory". All variables defined in this file
-will be available for commands. For example, getResolvedPath() Will return the
+will be available for commands. For example, getResolvedPath(somepath) Will return the
 correct resolved path, relative to the current working directory.
