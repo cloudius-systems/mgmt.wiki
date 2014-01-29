@@ -4,7 +4,7 @@ scripts. This might change in next versions of CRaSH, though.
 Location
 --------
 
-Commands are placed in mgmt/crash/src/main/resources/crash/commands.
+Commands are placed in mgmt/crash/src/main/resources/crash/commands/cloudius.
 
 Developing
 ----------
