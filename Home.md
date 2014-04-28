@@ -6,3 +6,4 @@ OSv is new innovative operating system built from ground up to serve a new gener
 * ssh accesMoving content to homes
 * how to build and run mgmt locally
 * mgmt and OSv integration
+* [[OSv Init]]
