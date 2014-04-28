@@ -7,7 +7,17 @@ The tasks falls into the following categories:
 4. Running the application - Running the actual application with its command line argument
 
 # System init stages
+1. Reading the local init file
+2. Downloading a remote cloud init file
+3. Start the API for external usage
+4. Run the applications
 
 # Init file 
 
 # Cloud init
+
+#OSV Init
+The OSV init responsible for the init tasks on the system boot.
+
+
+# Configuration example
