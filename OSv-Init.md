@@ -44,12 +44,22 @@ The file is in a Yaml format, and the commands are performed sequential
         command: PUT
         url: /env/path
         value: usr/local/bin
+    #fetch remote file from predetermine address
+    - INCLUDE
+        url: 192.168.1.1/remote_file.yaml
+
     #open httpserver for input
     - API
        command: PUT
        url: /server
        value: start
-
+    #sleep
     - Sleep
        time: 100
+
+    #run an application
+    - API
+      command: PUT
+      url: /app/java.so
+      params: -jar myjar.jar
 
