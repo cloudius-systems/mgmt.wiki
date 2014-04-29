@@ -13,16 +13,18 @@ The tasks falls into the following categories:
 3. Start the API for external usage
 4. Run the applications
 
+
+## OSV Init
+The OSV init responsible for the init tasks on the system boot. It reads the init file and starts additional applications.
+
+It also responsible for opening the API for external usage.
+
 ## Init file 
 The init file is a Yaml formatted file with instruction to the the OSv Init. Among the command in the file could be read a remote init file, which is a command to OSv Init itself.
 
 
 ## Cloud init
-Cloud init is a file that can be downloaded from a designated 
-
-
-## OSV Init
-The OSV init responsible for the init tasks on the system boot. It reads the init file and start
-
+Cloud init is a file that can be downloaded from a designated IP address. Cloud init in general can support multiple formats.
+OSv-Init will support Yaml format.
 
 ## Configuration example
