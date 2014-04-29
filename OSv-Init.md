@@ -6,18 +6,22 @@ The tasks falls into the following categories:
 3. File and directory handling - directory creation and file deletion.
 4. Running the application - Running the actual application with its command line argument
 
-# System init stages
+## System init stages
 1. Reading the local init file
 2. Downloading a remote cloud init file
 3. Start the API for external usage
 4. Run the applications
 
-# Init file 
-
-# Cloud init
-
-#OSV Init
-The OSV init responsible for the init tasks on the system boot.
+## Init file 
+The init file is a Yaml formatted file with instruction to the the OSv Init. Among the command in the file could be read a remote init file, which is a command to OSv Init itself.
 
 
-# Configuration example
+## Cloud init
+Cloud init is a file that can be downloaded from a designated 
+
+
+## OSV Init
+The OSV init responsible for the init tasks on the system boot. It reads the init file and start
+
+
+## Configuration example
