@@ -31,24 +31,25 @@ OSv-Init will support Yaml format.
 The configuration file is mostly API calls and some additional command to the OSv Init itself.
 
 The file is in a Yaml format, and the commands are performed sequential
-{{
+
 # create a log directory
-- API
-    command: PUT
-    url: /file/usr/log
-    op: MKDIR
-    permission: 0777
 
-- API
-    command: PUT
-    url: /env/path
-    value: usr/local/bin
-#open httpserver for input
-- API
-   command: PUT
-   url: /server
-   value: start
+    - API
+        command: PUT
+        url: /file/usr/log
+        op: MKDIR
+        permission: 0777
 
-- Sleep
-   time: 100
-}}
+    - API
+        command: PUT
+        url: /env/path
+        value: usr/local/bin
+    #open httpserver for input
+    - API
+       command: PUT
+       url: /server
+       value: start
+
+    - Sleep
+       time: 100
+
