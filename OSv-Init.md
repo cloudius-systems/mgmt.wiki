@@ -29,8 +29,9 @@ OSv-Init will support Yaml format.
 
 ## Configuration example
 The configuration file is mostly API calls and some additional command to the OSv Init itself.
-
 The file is in a Yaml format, and the commands are performed sequential
+
+
     # This is an example for a configuration file
     # create a log directory
     - API
