@@ -5,9 +5,10 @@ The tasks falls into the following categories:
 1. Network configuration - static/dhcp, dns etc.
 2. Environment variable
 3. File and directory handling - directory creation and file deletion.
-4. Running the application - Running the actual application with its command line argument
+4. Running the applicationד - Running the actual applicationד with their command line arguments
 
 ## System init stages
+After the system load the following stages are done before running the application:
 1. Reading the local init file
 2. Downloading a remote cloud init file
 3. Start the API for external usage
@@ -18,6 +19,9 @@ The tasks falls into the following categories:
 The OSV init responsible for the init tasks on the system boot. It reads the init file and starts additional applications.
 
 It also responsible for opening the API for external usage.
+
+The OSv Init uses the API for most of its operations, it does not rely on TCP to connect to it, but would use a mediator class for direct calls.
+
 
 ## Init file 
 The init file is a Yaml formatted file with instruction to the the OSv Init. Among the command in the file could be read a remote init file, which is a command to OSv Init itself.
