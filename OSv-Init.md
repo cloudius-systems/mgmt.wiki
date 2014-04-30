@@ -5,7 +5,7 @@ The tasks falls into the following categories:
 1. Network configuration - static/dhcp, dns etc.
 2. Environment variable
 3. File and directory handling - directory creation and file deletion.
-4. Running the applicationד - Running the actual applicationד with their command line arguments
+4. Running the application - Running the actual application with their command line arguments
 
 ## System init stages
 After the system load the following stages are done before running the application:
@@ -58,6 +58,7 @@ The file is in a Yaml format, and the commands are performed sequential
         command: PUT
         url: /init/include
         path: 192.168.1.1/remote_file.yaml
+        once: True
 
     #open httpserver for input
     - API
