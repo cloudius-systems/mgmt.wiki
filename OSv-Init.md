@@ -22,6 +22,11 @@ It also responsible for opening the API for external usage.
 
 The OSv Init uses the API for most of its operations, it does not rely on TCP to connect to it, but would use a mediator class for direct calls.
 
+The OSv can also receive instruction from the API. For that remote file fetch or additional file fetch are implemented as an API calls.
+
+To support that the OSv Init holds a command queue, it will only start performing a command after the previous command was completed.
+
+When the OSv Init execute a configuration file, it can be mark as 'once' meaning that if the same file was executed before, the command will be ignored.
 
 ## Init file 
 The init file is a Yaml formatted file with instruction to the the OSv Init. Among the command in the file could be read a remote init file, which is a command to OSv Init itself.
