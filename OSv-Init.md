@@ -49,8 +49,10 @@ The file is in a Yaml format, and the commands are performed sequential
         url: /env/path
         value: usr/local/bin
     #fetch remote file from predetermine address
-    - INCLUDE
-        url: 192.168.1.1/remote_file.yaml
+    - API
+        command: PUT
+        url: /init/include
+        path: 192.168.1.1/remote_file.yaml
 
     #open httpserver for input
     - API
