@@ -46,25 +46,29 @@ The file is in a Yaml format, and the commands are performed sequential
     - API
         command: PUT
         url: /file/usr/log
-        op: MKDIR
-        permission: 0777
+        parameters:
+            op: MKDIR
+            permission: 0777
 
     - API
         command: PUT
         url: /env/path
-        value: usr/local/bin
+        parameters:
+            value: usr/local/bin
     #fetch remote file from predetermine address
     - API
         command: PUT
         url: /init/include
-        path: 192.168.1.1/remote_file.yaml
-        once: True
+        parameters:
+            path: 192.168.1.1/remote_file.yaml
+            once: True
 
     #open httpserver for input
     - API
        command: PUT
        url: /server
-       value: start
+       parameters:
+          value: start
     #sleep
     - Sleep
        time: 100
@@ -73,5 +77,6 @@ The file is in a Yaml format, and the commands are performed sequential
     - API
       command: PUT
       url: /app/java.so
-      params: -jar myjar.jar
+      parameters:
+          params: -jar myjar.jar
 
