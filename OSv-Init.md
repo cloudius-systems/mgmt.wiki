@@ -1,5 +1,5 @@
 # OSv System Init
-A host perform a few task when booting.
+A host perform a few tasks when booting.
 The tasks falls into the following categories:
 
 1. Network configuration - static/dhcp, dns etc.
@@ -8,9 +8,9 @@ The tasks falls into the following categories:
 4. Running the application - Running the actual application with their command line arguments
 
 ## System init stages
-After the system load the following stages are done before running the application:
+After the system is loaded, the following stages are done before running the application:
 1. Reading the local init file
-2. Downloading a remote cloud init file
+2. Optionally, downloading a remote cloud init file
 3. Start the API for external usage
 4. Run the applications
 
@@ -21,10 +21,6 @@ The OSV init responsible for the init tasks on the system boot. It reads the ini
 It also responsible for opening the API for external usage.
 
 The OSv Init uses the API for most of its operations, it does not rely on TCP to connect to it, but would use a mediator class for direct calls.
-
-The OSv can also receive instruction from the API. For that remote file fetch or additional file fetch are implemented as an API calls.
-
-To support that the OSv Init holds a command queue, it will only start performing a command after the previous command was completed.
 
 When the OSv Init execute a configuration file, it can be mark as 'once' meaning that if the same file was executed before, the command will be ignored.
 
@@ -56,19 +52,13 @@ The file is in a Yaml format, and the commands are performed sequential
         parameters:
             value: usr/local/bin
     #fetch remote file from predetermine address
-    - API
-        command: PUT
-        url: /init/include
-        parameters:
-            path: 192.168.1.1/remote_file.yaml
-            once: True
+    - include
+        url: 192.168.1.1/remote_file.yaml
+        once: True
 
     #open httpserver for input
-    - API
-       command: PUT
-       url: /server
-       parameters:
-          value: start
+    - run-API
+
     #sleep
     - Sleep
        time: 100
