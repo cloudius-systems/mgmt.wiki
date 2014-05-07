@@ -61,7 +61,7 @@ The file is in a Yaml format, and the commands are performed sequential
     - run-API
 
     #sleep
-    - Sleep
+    - sleep
        time: 100
 
     #run an application
