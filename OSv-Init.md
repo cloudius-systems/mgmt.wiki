@@ -53,7 +53,8 @@ The file is in a Yaml format, and the commands are performed sequential
             value: usr/local/bin
     #fetch remote file from predetermine address
     - include
-        url: 192.168.1.1/remote_file.yaml
+        host: 192.168.1.1
+        url: /remote_file.yaml
         once: True
 
     #open httpserver for input
