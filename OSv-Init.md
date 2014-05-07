@@ -62,7 +62,7 @@ The file is in a Yaml format, and the commands are performed sequential
 
     #sleep
     - sleep
-       time: 100
+       milliseconds: 100
 
     #run an application
     - API
