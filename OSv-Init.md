@@ -43,7 +43,7 @@ The file is in a Yaml format, and the commands are performed sequential
         command: PUT
         url: /file/usr/log
         parameters:
-            op: MKDIR
+            op: MKDIRS
             permission: 0777
 
     - API
