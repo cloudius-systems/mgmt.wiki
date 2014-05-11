@@ -57,6 +57,8 @@ The file is in a Yaml format, and the commands are performed sequential
         url: /remote_file.yaml
         once: True
 
+    - echo: Running the API
+
     #open httpserver for input
     - run-API
 
