@@ -54,8 +54,8 @@ The file is in a Yaml format, and the commands are performed sequential
             value: usr/local/bin
     #fetch remote file from predetermine address
     - include
-        host: 192.168.1.1
-        url: /remote_file.yaml
+        host: 169.254.169.254
+        url: 2009-04-04/user-data
         once: True
 
     - echo
@@ -74,4 +74,3 @@ The file is in a Yaml format, and the commands are performed sequential
       url: /app/java.so
       parameters:
           params: -jar myjar.jar
-
