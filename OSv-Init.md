@@ -9,6 +9,7 @@ The tasks falls into the following categories:
 
 ## System init stages
 After the system is loaded, the following stages are done before running the application:
+
 1. Reading the local init file
 2. Optionally, downloading a remote cloud init file
 3. Start the API for external usage
