@@ -56,7 +56,7 @@ The file is in a Yaml format, and the commands are performed sequential
     - include
         host: 169.254.169.254
         url: 2009-04-04/user-data
-        once: True
+        once: true
 
     - echo
         message: Running the API
