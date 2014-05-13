@@ -64,10 +64,6 @@ The file is in a Yaml format, and the commands are performed sequential
     #open httpserver for input
     - open-rest-api
 
-    #sleep
-    - sleep
-       milliseconds: 100
-
     #run an application
     - api
       command: PUT
