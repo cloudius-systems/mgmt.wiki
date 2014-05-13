@@ -40,14 +40,14 @@ The file is in a Yaml format, and the commands are performed sequential
 
     # This is an example for a configuration file
     # create a log directory
-    - API
+    - api
         command: PUT
         url: /file/usr/log
         parameters:
             op: MKDIRS
             permission: 0777
 
-    - API
+    - api
         command: PUT
         url: /env/path
         parameters:
@@ -69,7 +69,7 @@ The file is in a Yaml format, and the commands are performed sequential
        milliseconds: 100
 
     #run an application
-    - API
+    - api
       command: PUT
       url: /app/java.so
       parameters:
