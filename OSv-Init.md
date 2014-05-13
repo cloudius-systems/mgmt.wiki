@@ -62,7 +62,7 @@ The file is in a Yaml format, and the commands are performed sequential
         message: Running the API
 
     #open httpserver for input
-    - run-API
+    - open-rest-api
 
     #sleep
     - sleep
