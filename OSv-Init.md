@@ -21,7 +21,7 @@ The OSV init responsible for the init tasks on the system boot. It reads the ini
 
 It also responsible for opening the API for external usage.
 
-The OSv Init uses the API for most of its operations, it does not rely on TCP to connect to it, but would use a mediator class for direct calls.
+The OSv Init uses the API for most of its operations, it does not rely on TCP to connect to it, but would use a mediator class for direct calls. The Osv Init can use the api even if the httpserver will not run on the system.
 
 When the OSv Init execute a configuration file, it can be mark as 'once' meaning that if the same file was executed before, the command will be ignored.
 
