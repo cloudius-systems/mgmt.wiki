@@ -17,7 +17,7 @@ After the system is loaded, the following stages are done before running the app
 
 
 ## OSV Init
-The OSV init responsible for the init tasks on the system boot. It reads the init file and starts additional applications.
+The OSV init is the responsible for the init tasks on the system boot. It reads the init file and starts additional applications.
 
 It also responsible for opening the API for external usage.
 
