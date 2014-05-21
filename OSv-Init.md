@@ -19,14 +19,14 @@ After the system is loaded, the following stages are done before running the app
 ## OSV Init
 The OSV init is the responsible for the init tasks on the system boot. It reads the init file and starts additional applications.
 
-It also responsible for opening the API for external usage.
+It's also responsible for opening the API for external usage.
 
-The OSv Init uses the API for most of its operations, it does not rely on TCP to connect to it, but would use a mediator class for direct calls. The Osv Init can use the api even if the httpserver will not run on the system.
+The OSv Init uses the API for most of its operations, it does not rely on TCP to connect to it, but would use a mediator class for direct calls. The OSv Init can use the API even if the httpserver will not run on the system.
 
-When the OSv Init execute a configuration file, it can be mark as 'once' meaning that if the same file was executed before, the command will be ignored.
+When the OSv Init executes a configuration file, it can be marked as 'once' meaning that the file was executed. Execution requests to files marked as once will be ignored.
 
 ## Init file 
-The init file is a Yaml formatted file with instruction to the the OSv Init. Among the command in the file could be read a remote init file, which is a command to OSv Init itself.
+The Init file is a Yaml formatted file with instruction(s) to the the OSv Init. Among the commands in the file, there could be a read request to a remote Init file, which is a command to OSv Init itself.
 
 
 ## Cloud init
@@ -34,8 +34,8 @@ Cloud init is a file that can be downloaded from a designated IP address. Cloud 
 OSv-Init will support Yaml format.
 
 ## Configuration example
-The configuration file is mostly API calls and some additional command to the OSv Init itself.
-The file is in a Yaml format, and the commands are performed sequential
+The configuration file is mostly API calls, and some additional commands to the OSv Init itself.
+The file is in a Yaml format, and the commands are performed sequentially.
 
 
     # This is an example for a configuration file
@@ -52,22 +52,22 @@ The file is in a Yaml format, and the commands are performed sequential
         url: /env/path
         parameters:
             value: usr/local/bin
-    #fetch remote file from predetermine address
+    # fetch remote file from a predetermined address
     - include
         host: 169.254.169.254
         url: 2009-04-04/user-data
         once: true
-    #echo to the screen
+    # echo to the screen
     - api
         command: GET
         url: /shel/echo
         parameters:
             message: Running the API
 
-    #open httpserver for input
+    # open httpserver for input
     - open-rest-api
 
-    #run an application
+    # run an application
     - api
       command: PUT
       url: /app/java.so
