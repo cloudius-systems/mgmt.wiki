@@ -40,36 +40,24 @@ The file is in a Yaml format, and the commands are performed sequentially.
 
     # This is an example for a configuration file
     # create a log directory
-    - api
-        command: PUT
-        url: /file/usr/log
-        parameters:
-            op: MKDIRS
-            permission: 0777
+    - PUT: /file/usr/log
+      op: MKDIRS
+      permission: 0777
 
-    - api
-        command: PUT
-        url: /env/path
-        parameters:
-            value: usr/local/bin
+    - PUT: /env/path
+      value: usr/local/bin
     # fetch remote file from a predetermined address
-    - include
-        host: 169.254.169.254
-        url: 2009-04-04/user-data
-        once: true
+    - GET: /include
+      host: 169.254.169.254
+      url: 2009-04-04/user-data
+      once: true
     # echo to the screen
-    - api
-        command: GET
-        url: /shel/echo
-        parameters:
-            message: Running the API
+    - GET: /shel/echo
+      message: Running the API
 
     # open httpserver for input
-    - open-rest-api
+    - GET: /open-rest-api
 
     # run an application
-    - api
-      command: PUT
-      url: /app/java.so
-      parameters:
-          params: -jar myjar.jar
+    - PUT: /app/java.so
+      params: -jar myjar.jar
