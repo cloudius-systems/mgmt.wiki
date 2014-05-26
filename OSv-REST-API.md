@@ -15,3 +15,5 @@ curl http://localhost:8000/os/version
 
 For an interactive API GUI, base on [Swagger](https://helloreverb.com/developers/swagger), point your browser to 
     [[http://localhost:8000/]]
+
+Off line version of the latest API is [here](http://osv.io/api/swagger-ui/dist/index.html)
