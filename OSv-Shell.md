@@ -11,6 +11,8 @@ The shell semantics should resemble Bash
 
 ## Building Blocks
 ### Command file
+The Command file is a Yaml file that maps a shell command to a the API and when needed map the API result to the output.
+
 
 
 ## External Libraries
