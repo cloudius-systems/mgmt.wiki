@@ -10,6 +10,8 @@ The shell will heavily relay on the API, leaving minimal logic in the Shell itse
 The shell semantics should resemble Bash
 
 ## Building Blocks
+SSH server
+
 ### Command file
 The Command file is a Yaml file that maps a shell command to a the API and when needed map the API result to the output.
 
@@ -18,4 +20,4 @@ The Command file is a Yaml file that maps a shell command to a the API and when 
 ## External Libraries
 1. SSH - libssh2
 2. Readline - bsd libedit
-3. Yaml interprater - Yaml-Cpp
+3. Json Parser
