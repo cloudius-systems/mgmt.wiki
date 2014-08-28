@@ -30,8 +30,7 @@ The Init file is a Yaml formatted file with instruction(s) to the the OSv Init. 
 
 
 ## Cloud init
-Cloud init is a file that can be downloaded from a designated IP address. Cloud init in general can support multiple formats.
-OSv-Init will support Yaml format.
+Cloud init is a file that can be downloaded from a designated IP address. Cloud init in general can support multiple formats. On OSv, it uses YAML format. For details, see the [Cloud init page on the OSv wiki](https://github.com/cloudius-systems/osv/wiki/cloud-init).
 
 ## Configuration example
 The init configuration file compose of API calls. The file is in a Yaml format, and the commands are performed sequentially.
